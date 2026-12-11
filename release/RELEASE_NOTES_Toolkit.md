@@ -68,7 +68,7 @@ requests it. Passwords are not saved.
 
 | Package | Version |
 |---|---|
-| Custom Wi-Fi Package | 2.2.1.382_hf |
+| Custom Wi-Fi Package | 2.2.1.383_hf |
 | Standalone Radio Apps | 1.0.14 |
 | Kernel Package | 1.0.7 |
 | Community Firmware | 9.0.2 r17160 |

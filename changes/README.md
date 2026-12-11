@@ -7,7 +7,7 @@ and shows every change made to upstream code. The three package zips are files o
 
 | File | Contents |
 |---|---|
-| `MANIFEST.tsv` | One row per file of `standaloneradioapps-1.0.14.zip`, `wifi-2.2.1.382_hf.zip` and `kernel-1.0.7.zip`, and one row per package of `source/toolkit/Cargo.lock`. |
+| `MANIFEST.tsv` | One row per file of `standaloneradioapps-1.0.14.zip`, `wifi-2.2.1.383_hf.zip` and `kernel-1.0.7.zip`, and one row per package of `source/toolkit/Cargo.lock`. |
 | `SOURCES.tsv` | The upstream source files that are changed and compiled into a released program (they are not shipped as files). |
 | `<component>/<original path>.diff` | One unified diff per changed upstream file: the original on the `---` side, the published file on the `+++` side. |
 | `../source/build/check_changes.py` | Checks this record against the zips and the originals. |

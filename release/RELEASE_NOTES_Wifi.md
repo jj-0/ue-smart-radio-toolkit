@@ -1,6 +1,6 @@
-# Release Notes — Custom Wi-Fi Package 2.2.1.382_hf
+# Release Notes — Custom Wi-Fi Package 2.2.1.383_hf
 
-Package Version: 2.2.1.382_hf
+Package Version: 2.2.1.383_hf
 Applies To: UE Smart Radio and Squeezebox Radio (AR6002 revision 2, hardware revision below 9)
 Required OS: Squeezebox Radio firmware with Linux kernel 2.6.26.8-rt16 (Logitech 7.4.0 to 7.7.3, Community Firmware 8 and 9)
 
@@ -58,6 +58,7 @@ Based on stock Atheros firmware 2.1.2.62 with 102 functions corrected and the re
 - Resolves an issue where restarting Wi-Fi stopped `udhcpc` and did not restart it, leaving the radio connected without renewing its IP address.
 - Resolves an issue where rapid `CONNECTED` events could spawn duplicate `udhcpc` processes; when more than one DHCP client is found for the Wi-Fi interface, one is kept (the one the client's pid file names) and the others are stopped without releasing the address.
 - The rejoin helper `/etc/ar6000/wifi-unhold.sh` clears `wpa_supplicant` 2.9's temporary hold on the network, which after one slow join (for example a router restart) could keep the radio from rejoining until it was rebooted, and it ends the 30-second scan wait after a failed join.
+- Resolves an issue where the radio appeared on the network as `SqueezeboxRadio` instead of its own name: the rejoin helper's DHCP requests, which usually obtain the lease after a join, sent that fixed name. They now send the radio's configured hostname (`/etc/hostname`), as `wpa_action` does.
 
 ## Other Changes
 

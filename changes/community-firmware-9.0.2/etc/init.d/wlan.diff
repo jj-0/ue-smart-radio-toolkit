@@ -1,6 +1,6 @@
-# wlan.diff: the changes from community-firmware-9.0.2 9.0.2 r17160, /etc/init.d/wlan, to the published wifi-2.2.1.382_hf/install/etc/ar6000/wlan
+# wlan.diff: the changes from community-firmware-9.0.2 9.0.2 r17160, /etc/init.d/wlan, to the published wifi-2.2.1.383_hf/install/etc/ar6000/wlan
 --- a/etc/init.d/wlan
-+++ b/wifi-2.2.1.382_hf/install/etc/ar6000/wlan
++++ b/wifi-2.2.1.383_hf/install/etc/ar6000/wlan
 @@ -35,11 +35,27 @@
  	    SETMAC="--setmac $macaddr"
  	fi

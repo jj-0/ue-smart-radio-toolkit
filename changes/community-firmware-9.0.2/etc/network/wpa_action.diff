@@ -1,6 +1,6 @@
-# wpa_action.diff: the changes from community-firmware-9.0.2 9.0.2 r17160, /etc/network/wpa_action, to the published wifi-2.2.1.382_hf/install/etc/ar6000/wpa_action
+# wpa_action.diff: the changes from community-firmware-9.0.2 9.0.2 r17160, /etc/network/wpa_action, to the published wifi-2.2.1.383_hf/install/etc/ar6000/wpa_action
 --- a/etc/network/wpa_action
-+++ b/wifi-2.2.1.382_hf/install/etc/ar6000/wpa_action
++++ b/wifi-2.2.1.383_hf/install/etc/ar6000/wpa_action
 @@ -3,14 +3,76 @@
  IFNAME=$1
  CMD=$2

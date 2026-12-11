@@ -1,4 +1,4 @@
-package 2.2.1.382_hf (the custom firmware/driver package)
+package 2.2.1.383_hf (the custom firmware/driver package)
 firmware /etc/ar6000/athwlan.bin        b8468840cc760615b2978189d353fc28 (Atheros 2.1.2.62 with 102 corrected functions; beacons and probe responses over 800 B cut, not dropped)
 driver   /etc/ar6000/ar6000.ko          1dc765a0e62b91a140cc51a59a7f267a (Atheros 2.2.1.83 with Community Firmware 9.0.2 and stability patches)
 script   /etc/ar6000/loadAR6000l.sh     932ee37f7ccfcd6a5809d0bd260a997a (SqueezeOS loadAR6000l.sh, with the gate that hands over to the radio's own load script, chip-up fallback to the stock set, passive scanning, and custom loader; run in place of /lib/atheros/loadAR6000l.sh, which is never changed)

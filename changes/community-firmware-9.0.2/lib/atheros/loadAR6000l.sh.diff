@@ -1,6 +1,6 @@
-# loadAR6000l.sh.diff: the changes from community-firmware-9.0.2 9.0.2 r17160, /lib/atheros/loadAR6000l.sh, to the published wifi-2.2.1.382_hf/install/etc/ar6000/loadAR6000l.sh
+# loadAR6000l.sh.diff: the changes from community-firmware-9.0.2 9.0.2 r17160, /lib/atheros/loadAR6000l.sh, to the published wifi-2.2.1.383_hf/install/etc/ar6000/loadAR6000l.sh
 --- a/lib/atheros/loadAR6000l.sh
-+++ b/wifi-2.2.1.382_hf/install/etc/ar6000/loadAR6000l.sh
++++ b/wifi-2.2.1.383_hf/install/etc/ar6000/loadAR6000l.sh
 @@ -28,9 +28,49 @@
      exit 0
  }

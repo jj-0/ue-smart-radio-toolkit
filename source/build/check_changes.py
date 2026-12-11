@@ -36,7 +36,7 @@ import common
 HERE = common.HERE
 REPO = common.REPO
 CHANGES = os.path.join(REPO, "changes")
-ZIPS = ["standaloneradioapps-1.0.14.zip", "wifi-2.2.1.382_hf.zip", "kernel-1.0.7.zip"]
+ZIPS = ["standaloneradioapps-1.0.14.zip", "wifi-2.2.1.383_hf.zip", "kernel-1.0.7.zip"]
 COLUMNS = ["package", "path", "sha256", "kind", "component", "version", "origin", "original", "diff"]
 SOURCE_COLUMNS = ["program", "file", "eol", "component", "version", "origin", "original", "diff"]
 

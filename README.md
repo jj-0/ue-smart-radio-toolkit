@@ -68,7 +68,7 @@ the stream to Standalone Radio, which plays it like a radio station.
 |---|---|---|
 | UE Smart Radio Toolkit | 1.0.50 | Windows program. Finds the radios on the local network, reports what is installed on each, installs and removes firmware and packages, backs up and restores a radio. |
 | Standalone Radio Apps | 1.0.14 | Package installed on the radio. Adds Live Radio, iHeartRadio, SiriusXM, LiveOne, Pandora, SoundCloud, Bandcamp, AirPlay and Standalone Base, and updates the Home menu and icons. |
-| Custom Wi-Fi Package | 2.2.1.382_hf | Package installed on the radio. Installs an updated Wi-Fi driver and updated Wi-Fi chip firmware. Resolves playback stalls, reconnect delays and dropouts. |
+| Custom Wi-Fi Package | 2.2.1.383_hf | Package installed on the radio. Installs an updated Wi-Fi driver and updated Wi-Fi chip firmware. Resolves playback stalls, reconnect delays and dropouts. |
 | Kernel Package | 1.0.7 | Optional package installed on the radio. Installs a Linux kernel with three corrections to SDIO interrupt handling, the interface used by the Wi-Fi chip. Also contains the stock kernel. |
 | Community Firmware | 9.0.2 r17160 | Firmware image for the radio, as published by the Lyrion community. Not modified. |
 
@@ -93,7 +93,7 @@ The files are on the [Release page](https://github.com/HieronymusFox/ue-smart-ra
 | File | Contents |
 |---|---|
 | `UESmartRadioToolkit.exe` | UE Smart Radio Toolkit. A single executable. No installation is required. |
-| `wifi-2.2.1.382_hf.zip` | Custom Wi-Fi Package. |
+| `wifi-2.2.1.383_hf.zip` | Custom Wi-Fi Package. |
 | `standaloneradioapps-1.0.14.zip` | Standalone Radio Apps. |
 | `kernel-1.0.7.zip` | Kernel Package. |
 | `SHA256SUMS` | SHA-256 checksums of the four files. |

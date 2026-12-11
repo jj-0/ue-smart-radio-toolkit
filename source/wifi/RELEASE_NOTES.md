@@ -1,6 +1,6 @@
-# Release Notes — Custom Wi-Fi Package 2.2.1.382_hf
+# Release Notes — Custom Wi-Fi Package 2.2.1.383_hf
 
-Package Version: 2.2.1.382_hf
+Package Version: 2.2.1.383_hf
 Applies To: UE Smart Radio and Squeezebox Radio (AR6002 revision 2, hardware revision below 9)
 Required OS: Squeezebox Radio firmware with Linux kernel 2.6.26.8-rt16 (Logitech 7.4.0 to 7.7.3, Community Firmware 8 and 9)
 

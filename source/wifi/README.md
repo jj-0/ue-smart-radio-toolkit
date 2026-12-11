@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Version | 2.2.1.382_hf |
+| Version | 2.2.1.383_hf |
 | Supported devices | UE Smart Radio and Squeezebox Radio, hardware revision below 9 (Atheros AR6002 Wi-Fi chip, revision 2) |
 | Required firmware | Squeezebox Radio firmware with Linux kernel 2.6.26.8-rt16: Logitech 7.4.0 to 7.7.3, Community Firmware 8 and 9. SSH enabled. |
 
@@ -45,7 +45,7 @@ checks pass.
 
 ### UE Smart Radio Toolkit
 
-1. Copy `wifi-2.2.1.382_hf.zip` to the Toolkit's Packages folder.
+1. Copy `wifi-2.2.1.383_hf.zip` to the Toolkit's Packages folder.
 2. Select the radio. On the Wi-Fi update card, click Select package and choose this package.
 3. Click the Install or Update button. The radio restarts when the installation is complete.
 
@@ -108,7 +108,7 @@ After the restart, over SSH:
     # Expected: 32
 
     head -n 1 /etc/ar6000/VERSION
-    # Expected: package 2.2.1.382_hf (the custom firmware/driver package)
+    # Expected: package 2.2.1.383_hf (the custom firmware/driver package)
 
     sh /etc/ar6000/install.sh --check
     # Reports compatibility and the guard status for this boot
